@@ -1,0 +1,19 @@
+# Nmap 7.95 scan initiated Thu Nov 13 13:24:58 2025 as: /usr/lib/nmap/nmap -sS -sV -O -oN nmap-project.txt 192.168.0.9
+Nmap scan report for 192.168.0.9
+Host is up (0.0024s latency).
+Not shown: 995 filtered tcp ports (no-response)
+PORT    STATE SERVICE         VERSION
+135/tcp open  msrpc?
+139/tcp open  netbios-ssn     Microsoft Windows netbios-ssn
+445/tcp open  microsoft-ds?
+902/tcp open  ssl/vmware-auth VMware Authentication Daemon 1.10 (Uses VNC, SOAP)
+912/tcp open  vmware-auth     VMware Authentication Daemon 1.0 (Uses VNC, SOAP)
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: general purpose
+Running: Microsoft Windows XP|7|2012
+OS CPE: cpe:/o:microsoft:windows_xp::sp3 cpe:/o:microsoft:windows_7 cpe:/o:microsoft:windows_server_2012
+OS details: Microsoft Windows XP SP3 or Windows 7 or Windows Server 2012
+Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Nov 13 13:25:28 2025 -- 1 IP address (1 host up) scanned in 30.70 seconds
